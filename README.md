@@ -22,6 +22,7 @@
 
 ### 开发环境
 Keil MDK5 + STM32CubeMX
+配置
 <img width="1280" height="800" alt="屏幕截图 2026-12-03 115404" src="https://github.com/user-attachments/assets/10a9c668-5809-4a33-9d62-4387898fc6ef" />
 <img width="1280" height="797" alt="屏幕截图 2026-12-03 115411" src="https://github.com/user-attachments/assets/32e1a0a9-ed23-4731-9520-cf0b266db7e5" />
 <img width="1277" height="799" alt="屏幕截图 2026-12-03 115414" src="https://github.com/user-attachments/assets/8fb929b3-945d-469d-bba4-530a8d2ffe3a" />
