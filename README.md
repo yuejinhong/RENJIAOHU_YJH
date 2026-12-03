@@ -30,17 +30,25 @@ Keil MDK5 + STM32CubeMX
 
 主函数
 #include "main.h"
+
 #include "adc.h"
+
 #include "gpio.h"
+
 #include "fsmc.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "lcd.h"
+
 #include "rgb.h"
+
 #include "air.h"
+
 #include "ui.h"
+
 #include "keys.h"
+
 #include "led.h"
 /* USER CODE END Includes */
 
